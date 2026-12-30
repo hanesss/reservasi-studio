@@ -1,0 +1,104 @@
+/*
+ * Stylesheet : public/css/konfirmasi.css
+ * Deskripsi  : Styling tambahan khusus halaman konfirmasi reservasi publik.
+ *              Memakai ulang class dasar dari public/css/booking.css.
+ * Author     : Hanif Isma Nugraha
+ * Version    : 1.0
+ * Updated    : 2026-12-30
+ */
+
+/* ===== Stepper State Selesai ===== */
+.step-indicator.completed {
+    color: #059669;
+}
+
+.step-indicator.completed .step-dot {
+    background: #10b981;
+    border-color: #10b981;
+    color: #ffffff;
+}
+
+.step-line.completed {
+    background: #10b981;
+}
+
+/* ===== Banner Peringatan Ringan ===== */
+.confirm-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    background: #eef2ff;
+    border: 1px solid #c7d2fe;
+    border-radius: 0.9rem;
+    padding: 0.9rem 1rem;
+    color: #3730a3;
+    font-size: 0.875rem;
+    line-height: 1.5;
+}
+
+.confirm-notice-icon {
+    font-size: 1.15rem;
+    flex-shrink: 0;
+    margin-top: 0.05rem;
+}
+
+/* ===== Tile Data Read-Only ===== */
+.info-tile {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.85rem;
+    padding: 0.9rem 1rem;
+    height: 100%;
+}
+
+.info-tile-label {
+    font-size: 0.74rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748b;
+    margin-bottom: 0.25rem;
+}
+
+.info-tile-value {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #0f172a;
+    word-break: break-word;
+}
+
+/* ===== Highlight Box Studio ===== */
+.studio-highlight-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.95rem;
+    padding: 1rem 1.15rem;
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+}
+
+.studio-badge-code {
+    background: #0f172a;
+    color: #f8fafc;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+}
+
+/* ===== Badge Status Ringkasan ===== */
+.summary-status-badge {
+    background: #ecfdf5;
+    color: #047857;
+    border: 1px solid #a7f3d0;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.summary-note-box {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    padding: 0.75rem 0.9rem;
+}

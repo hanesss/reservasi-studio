@@ -1,0 +1,588 @@
+/*
+ * Stylesheet : public/css/admin.css
+ * Deskripsi  : Styling global area admin (Login, Studio, Pelanggan, Reservasi).
+ * Author     : Hanif Isma Nugraha
+ * Version    : 1.0
+ * Updated    : 2026-12-30
+ */
+
+ .admin-page,
+ .auth-wrapper {
+     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+     color: #1e293b;
+ }
+ 
+ /* ===== Halaman Login Admin ===== */
+ .auth-wrapper {
+     min-height: calc(100vh - 200px);
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     padding: 2rem 0;
+ }
+ 
+ .auth-card {
+     width: 100%;
+     max-width: 430px;
+     background: #ffffff;
+     border: 1px solid #e2e8f0;
+     border-radius: 1.35rem;
+     padding: 2.25rem;
+     box-shadow: 0 20px 45px -24px rgba(15, 23, 42, 0.22);
+ }
+ 
+ .auth-brand-icon {
+     width: 56px;
+     height: 56px;
+     border-radius: 1rem;
+     background:
+         radial-gradient(circle at 80% 20%, rgba(99, 102, 241, 0.45) 0%, transparent 55%),
+         linear-gradient(135deg, #0f172a 0%, #312e81 100%);
+     color: #ffffff;
+     font-size: 1.5rem;
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     box-shadow: 0 10px 22px -10px rgba(49, 46, 129, 0.55);
+ }
+ 
+ .auth-title {
+     font-weight: 800;
+     letter-spacing: -0.02em;
+     color: #0f172a;
+ }
+ 
+ .auth-label {
+     font-size: 0.85rem;
+     font-weight: 600;
+     color: #334155;
+     margin-bottom: 0.4rem;
+ }
+ 
+ .auth-input {
+     border: 1px solid #cbd5e1;
+     border-radius: 0.75rem;
+     padding: 0.7rem 0.95rem;
+     font-size: 0.925rem;
+     background-color: #f8fafc;
+     color: #0f172a;
+     transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+ }
+ 
+ .auth-input::placeholder {
+     color: #94a3b8;
+ }
+ 
+ .auth-input:focus {
+     background-color: #ffffff;
+     border-color: #6366f1;
+     box-shadow: 0 0 0 0.2rem rgba(99, 102, 241, 0.14);
+ }
+ 
+ .auth-input-group .auth-input {
+     border-right: none;
+     border-radius: 0.75rem 0 0 0.75rem;
+ }
+ 
+ .auth-input-group .auth-input.is-invalid {
+     border-right: 1px solid #dc3545;
+ }
+ 
+ .auth-toggle-btn {
+     border: 1px solid #cbd5e1;
+     border-left: none;
+     border-radius: 0 0.75rem 0.75rem 0;
+     background-color: #f8fafc;
+     color: #64748b;
+     padding: 0 0.95rem;
+     transition: color 0.2s ease, background-color 0.2s ease;
+ }
+ 
+ .auth-toggle-btn:hover {
+     background-color: #f1f5f9;
+     color: #0f172a;
+ }
+ 
+ .auth-alert {
+     background: #fef2f2;
+     border: 1px solid #fecaca;
+     color: #b91c1c;
+     border-radius: 0.85rem;
+     font-size: 0.85rem;
+     padding: 0.75rem 0.9rem;
+ }
+ 
+ .btn-auth-submit {
+     background: linear-gradient(135deg, #0f172a 0%, #312e81 100%);
+     border: none;
+     color: #ffffff;
+     font-weight: 600;
+     font-size: 0.95rem;
+     padding: 0.75rem 1.25rem;
+     border-radius: 999px;
+     transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+     box-shadow: 0 10px 22px -10px rgba(15, 23, 42, 0.5);
+ }
+ 
+ .btn-auth-submit:hover {
+     background: linear-gradient(135deg, #4f46e5 0%, #4338ca 100%);
+     color: #ffffff;
+     transform: translateY(-1px);
+     box-shadow: 0 12px 24px -10px rgba(79, 70, 229, 0.6);
+ }
+ 
+ .auth-back-link {
+     color: #64748b;
+     font-size: 0.85rem;
+     font-weight: 500;
+     text-decoration: none;
+     transition: color 0.2s ease;
+ }
+ 
+ .auth-back-link:hover {
+     color: #0f172a;
+ }
+ 
+ /* ===== Header Halaman Admin ===== */
+ .admin-eyebrow {
+     font-size: 0.72rem;
+     font-weight: 700;
+     letter-spacing: 0.08em;
+     text-transform: uppercase;
+     color: #4f46e5;
+ }
+ 
+ .admin-title {
+     font-weight: 800;
+     letter-spacing: -0.02em;
+     color: #0f172a;
+ }
+ 
+ .btn-admin-primary {
+     background: linear-gradient(135deg, #0f172a 0%, #312e81 100%);
+     border: none;
+     color: #ffffff;
+     font-weight: 600;
+     font-size: 0.875rem;
+     padding: 0.6rem 1.25rem;
+     border-radius: 999px;
+     transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+     box-shadow: 0 8px 18px -8px rgba(15, 23, 42, 0.45);
+ }
+ 
+ .btn-admin-primary:hover {
+     background: linear-gradient(135deg, #4f46e5 0%, #4338ca 100%);
+     color: #ffffff;
+     transform: translateY(-1px);
+ }
+ 
+ .btn-admin-secondary {
+     background: #ffffff;
+     border: 1px solid #cbd5e1;
+     color: #334155;
+     font-weight: 600;
+     font-size: 0.875rem;
+     padding: 0.6rem 1.2rem;
+     border-radius: 999px;
+     transition: all 0.2s ease;
+ }
+ 
+ .btn-admin-secondary:hover {
+     background: #f1f5f9;
+     border-color: #94a3b8;
+     color: #0f172a;
+ }
+ 
+ /* ===== KPI Mini Stat Cards ===== */
+ .admin-stat-card {
+     background: #ffffff;
+     border: 1px solid #e2e8f0;
+     border-radius: 1rem;
+     padding: 1rem 1.15rem;
+     display: flex;
+     align-items: center;
+     gap: 0.85rem;
+     height: 100%;
+     box-shadow: 0 8px 20px -16px rgba(15, 23, 42, 0.2);
+ }
+ 
+ .admin-stat-icon {
+     width: 44px;
+     height: 44px;
+     border-radius: 0.75rem;
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 1.2rem;
+     flex-shrink: 0;
+ }
+ 
+ .admin-stat-value {
+     font-size: 1.25rem;
+     font-weight: 800;
+     color: #0f172a;
+     line-height: 1.15;
+ }
+ 
+ .admin-stat-label {
+     font-size: 0.78rem;
+     color: #64748b;
+     font-weight: 500;
+ }
+ 
+ /* ===== Card & Toolbar Tabel ===== */
+ .admin-card {
+     background: #ffffff;
+     border: 1px solid #e2e8f0;
+     border-radius: 1.25rem;
+     overflow: hidden;
+     box-shadow: 0 12px 30px -18px rgba(15, 23, 42, 0.14);
+ }
+ 
+ .admin-toolbar {
+     padding: 1rem 1.25rem;
+     border-bottom: 1px solid #e2e8f0;
+     background: #ffffff;
+ }
+ 
+ .admin-search-wrap {
+     position: relative;
+     min-width: 240px;
+ }
+ 
+ .admin-search-icon {
+     position: absolute;
+     left: 0.9rem;
+     top: 50%;
+     transform: translateY(-50%);
+     color: #94a3b8;
+     font-size: 0.9rem;
+     pointer-events: none;
+ }
+ 
+ .admin-search-input {
+     border: 1px solid #e2e8f0;
+     border-radius: 999px;
+     padding: 0.48rem 1rem 0.48rem 2.35rem;
+     font-size: 0.875rem;
+     background: #f8fafc;
+     color: #0f172a;
+ }
+ 
+ .admin-search-input:focus {
+     background: #ffffff;
+     border-color: #6366f1;
+     box-shadow: 0 0 0 0.18rem rgba(99, 102, 241, 0.14);
+ }
+ 
+ /* ===== Tabel Data Modern ===== */
+ .admin-table {
+     margin-bottom: 0;
+     font-size: 0.9rem;
+ }
+ 
+ .admin-table thead th {
+     background: #f8fafc;
+     color: #475569;
+     font-size: 0.72rem;
+     font-weight: 700;
+     text-transform: uppercase;
+     letter-spacing: 0.05em;
+     padding: 0.85rem 1.15rem;
+     border-bottom: 1px solid #e2e8f0;
+     white-space: nowrap;
+ }
+ 
+ .admin-table tbody td {
+     padding: 0.95rem 1.15rem;
+     vertical-align: middle;
+     border-bottom: 1px solid #f1f5f9;
+     color: #1e293b;
+ }
+ 
+ .admin-table tbody tr:last-child td {
+     border-bottom: none;
+ }
+ 
+ .admin-table tbody tr:hover {
+     background-color: #f8fafc;
+ }
+ 
+ .admin-code-badge {
+     font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+     font-size: 0.75rem;
+     font-weight: 700;
+     background: #0f172a;
+     color: #f8fafc;
+     padding: 0.32rem 0.6rem;
+     border-radius: 0.45rem;
+     letter-spacing: 0.03em;
+     display: inline-block;
+     white-space: nowrap;
+ }
+ 
+ .admin-badge {
+     font-size: 0.74rem;
+     font-weight: 600;
+     padding: 0.35rem 0.7rem;
+     border-radius: 999px;
+     display: inline-flex;
+     align-items: center;
+     gap: 0.35rem;
+     white-space: nowrap;
+ }
+ 
+ .admin-badge-success {
+     background: #ecfdf5;
+     color: #047857;
+     border: 1px solid #a7f3d0;
+ }
+ 
+ .admin-badge-danger {
+     background: #fef2f2;
+     color: #b91c1c;
+     border: 1px solid #fecaca;
+ }
+ 
+ .admin-badge-warning {
+     background: #fffbeb;
+     color: #b45309;
+     border: 1px solid #fde68a;
+ }
+ 
+ .admin-badge-info {
+     background: #eef2ff;
+     color: #3730a3;
+     border: 1px solid #c7d2fe;
+ }
+ 
+ .admin-badge-neutral {
+     background: #f1f5f9;
+     color: #475569;
+     border: 1px solid #e2e8f0;
+ }
+ 
+ /* ===== Tombol Aksi Tabel ===== */
+ .admin-action-group {
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     gap: 0.45rem;
+ }
+ 
+ .btn-icon-action {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    border-radius: 0.6rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.92rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+    text-decoration: none;
+ }
+
+ .btn-icon-action:hover {
+    transform: translateY(-1px);
+ }
+ 
+ .btn-icon-edit {
+    background-color: #eef2ff;
+    border: 1px solid #c7d2fe;
+    color: #4f46e5;
+ }
+ 
+ .btn-icon-edit:hover {
+    background-color: #4f46e5;
+    border-color: #4f46e5;
+    color: #ffffff;
+ }
+ 
+ .btn-icon-pdf {
+    background-color: #e0f2fe;
+    border: 1px solid #bae6fd;
+    color: #0369a1;
+ }
+ 
+ .btn-icon-pdf:hover {
+    background-color: #0284c7;
+    border-color: #0284c7;
+    color: #ffffff;
+ }
+
+ .btn-icon-success {
+    background-color: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    color: #047857;
+ }
+
+.btn-icon-success:hover {
+    background-color: #059669;
+    border-color: #059669;
+    color: #ffffff;
+ }
+ 
+ .btn-icon-delete {
+    background-color: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #dc2626;
+ }
+
+.btn-icon-delete:hover {
+    background-color: #dc2626;
+    border-color: #dc2626;
+    color: #ffffff;
+ }
+ 
+ .admin-empty-state {
+     padding: 3rem 1.5rem;
+     text-align: center;
+     color: #64748b;
+ }
+ 
+ .admin-empty-icon {
+     font-size: 2.5rem;
+     color: #cbd5e1;
+ }
+ 
+ /* ===== Form Create / Edit Admin ===== */
+ .admin-form-card {
+     background: #ffffff;
+     border: 1px solid #e2e8f0;
+     border-radius: 1.25rem;
+     padding: 2rem;
+     max-width: 760px;
+     box-shadow: 0 12px 30px -18px rgba(15, 23, 42, 0.14);
+ }
+ 
+ .admin-label {
+     font-size: 0.86rem;
+     font-weight: 600;
+     color: #334155;
+     margin-bottom: 0.4rem;
+ }
+ 
+ .admin-input {
+     border: 1px solid #cbd5e1;
+     border-radius: 0.75rem;
+     padding: 0.65rem 0.9rem;
+     font-size: 0.92rem;
+     background-color: #f8fafc;
+     color: #0f172a;
+     transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+ }
+ 
+ .admin-input:focus {
+     background-color: #ffffff;
+     border-color: #6366f1;
+     box-shadow: 0 0 0 0.2rem rgba(99, 102, 241, 0.14);
+ }
+ 
+ .admin-divider {
+     border-color: #e2e8f0;
+     opacity: 1;
+ }
+ 
+ .admin-back-link {
+     display: inline-flex;
+     align-items: center;
+     gap: 0.35rem;
+     color: #64748b;
+     font-size: 0.86rem;
+     font-weight: 500;
+     text-decoration: none;
+     transition: color 0.2s ease;
+ }
+ 
+ .admin-back-link:hover {
+     color: #0f172a;
+ }
+
+ .col-aksi {
+    width: 170px;
+ }
+ 
+ /* ===== Alert Notifikasi Flash ===== */
+ .admin-flash-success {
+     background: #ecfdf5;
+     border: 1px solid #a7f3d0;
+     color: #065f46;
+     border-radius: 0.9rem;
+     font-size: 0.88rem;
+ }
+ 
+ .admin-flash-error {
+     background: #fef2f2;
+     border: 1px solid #fecaca;
+     color: #991b1b;
+     border-radius: 0.9rem;
+     font-size: 0.88rem;
+ }
+
+ /* Padding bar atas & bawah DataTables v1 */
+.dataTables_wrapper .row:first-child {
+    padding: 0.9rem 1.25rem 0.65rem;
+    align-items: center;
+}
+
+.dataTables_wrapper .row:last-child {
+    padding: 0.75rem 1.25rem 0.9rem;
+    align-items: center;
+}
+
+/* Padding bar atas & bawah DataTables v2 (jika memakai versi 2) */
+.dt-container .dt-layout-row:first-child {
+    padding: 0.9rem 1.25rem 0.65rem;
+}
+
+.dt-container .dt-layout-row:last-child {
+    padding: 0.75rem 1.25rem 0.9rem;
+}
+
+/* ===== Tambahan Layout Form Create / Edit Admin ===== */
+.admin-form-wrap {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.admin-form-card {
+    max-width: none;
+}
+
+.admin-input-prefix {
+    background-color: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-right: none;
+    border-radius: 0.75rem 0 0 0.75rem;
+    color: #475569;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.input-group .admin-input-with-prefix {
+    border-radius: 0 0.75rem 0.75rem 0;
+}
+
+.admin-estimate-box {
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 0.9rem;
+    padding: 1rem 1.15rem;
+}
+
+.admin-estimate-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748b;
+}
+
+.admin-estimate-value {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #0d6efd;
+    letter-spacing: -0.02em;
+}

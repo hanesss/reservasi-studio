@@ -1,0 +1,435 @@
+/*
+ * Stylesheet : public/css/pdf.css
+ * Deskripsi  : Styling khusus template bukti cetak reservasi DomPDF.
+ *              Menggunakan layout tabel agar kompatibel penuh dengan engine DomPDF.
+ * Author     : Hanif Isma Nugraha
+ * Version    : 1.0
+ * Updated    : 2026-12-30
+ */
+
+ @page {
+    margin: 24px 28px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'DejaVu Sans', Arial, sans-serif;
+    font-size: 11px;
+    line-height: 1.45;
+    color: #1e293b;
+    background-color: #ffffff;
+}
+
+/* ===== Wrapper Utama ===== */
+.pdf-wrapper {
+    width: 100%;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+/* ===== Header Banner ===== */
+.pdf-header {
+    background-color: #0f172a;
+    color: #ffffff;
+    padding: 18px 22px;
+    border-bottom: 4px solid #4f46e5;
+    border-radius: 7px 7px 0 0;
+}
+
+.pdf-header-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.pdf-header-left {
+    width: 58%;
+    vertical-align: middle;
+}
+
+.pdf-header-right {
+    width: 42%;
+    vertical-align: middle;
+    text-align: right;
+}
+
+.pdf-brand {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: -0.3px;
+    color: #ffffff;
+    margin: 0 0 2px 0;
+}
+
+.pdf-brand-accent {
+    color: #818cf8;
+}
+
+.pdf-brand-sub {
+    font-size: 10px;
+    color: #cbd5e1;
+    margin: 0;
+}
+
+.pdf-doc-title {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.8px;
+    color: #ffffff;
+    text-transform: uppercase;
+    margin: 0 0 3px 0;
+}
+
+.pdf-doc-sub {
+    font-size: 9.5px;
+    color: #cbd5e1;
+    margin: 0;
+}
+
+/* ===== Isi Dokumen ===== */
+.pdf-body {
+    padding: 20px 22px 18px 22px;
+}
+
+/* ===== Strip Kode Booking & Status ===== */
+.pdf-meta-box {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 18px;
+}
+
+.pdf-meta-cell {
+    padding: 12px 14px;
+    vertical-align: middle;
+    border-right: 1px solid #e2e8f0;
+}
+
+.pdf-meta-cell-last {
+    padding: 12px 14px;
+    vertical-align: middle;
+    text-align: right;
+    width: 24%;
+}
+
+.pdf-meta-kode {
+    width: 40%;
+}
+
+.pdf-meta-tgl {
+    width: 36%;
+}
+
+.pdf-meta-label {
+    font-size: 8.5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: #64748b;
+    margin-bottom: 3px;
+}
+
+.pdf-kode-value {
+    font-family: 'DejaVu Sans Mono', monospace;
+    font-size: 15px;
+    font-weight: bold;
+    color: #0f172a;
+    letter-spacing: 0.5px;
+}
+
+.pdf-meta-value {
+    font-size: 10.5px;
+    font-weight: bold;
+    color: #0f172a;
+}
+
+.pdf-status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 12px;
+    background-color: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    color: #047857;
+    font-size: 9px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+/* ===== Judul Seksi ===== */
+.pdf-section-title {
+    font-size: 9px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #4f46e5;
+    margin: 0 0 8px 0;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.pdf-section {
+    margin-bottom: 18px;
+}
+
+/* ===== Grid Kartu Info (Tabel) ===== */
+.pdf-info-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.pdf-info-cell {
+    width: 50%;
+    vertical-align: top;
+}
+
+.pdf-info-cell-left {
+    padding-right: 6px;
+}
+
+.pdf-info-cell-right {
+    padding-left: 6px;
+}
+
+.pdf-info-cell-3a {
+    width: 42%;
+    padding-right: 6px;
+    vertical-align: top;
+}
+
+.pdf-info-cell-3b {
+    width: 34%;
+    padding-left: 3px;
+    padding-right: 3px;
+    vertical-align: top;
+}
+
+.pdf-info-cell-3c {
+    width: 24%;
+    padding-left: 6px;
+    vertical-align: top;
+}
+
+.pdf-tile {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 9px 11px;
+}
+
+.pdf-tile-label {
+    font-size: 8.5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: #64748b;
+    margin-bottom: 3px;
+}
+
+.pdf-tile-value {
+    font-size: 11px;
+    font-weight: bold;
+    color: #0f172a;
+}
+
+/* ===== Highlight Studio ===== */
+.pdf-studio-box {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #eef2ff;
+    border: 1px solid #c7d2fe;
+    margin-bottom: 10px;
+}
+
+.pdf-studio-cell {
+    padding: 10px 12px;
+    vertical-align: middle;
+}
+
+.pdf-studio-code {
+    display: inline-block;
+    background-color: #0f172a;
+    color: #ffffff;
+    font-family: 'DejaVu Sans Mono', monospace;
+    font-size: 8.5px;
+    font-weight: bold;
+    padding: 2px 7px;
+    border-radius: 4px;
+    margin-right: 5px;
+}
+
+.pdf-studio-type {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #3730a3;
+    border: 1px solid #c7d2fe;
+    font-size: 8.5px;
+    font-weight: bold;
+    padding: 2px 7px;
+    border-radius: 4px;
+}
+
+.pdf-studio-name {
+    font-size: 13px;
+    font-weight: bold;
+    color: #0f172a;
+    margin-top: 5px;
+}
+
+/* ===== Garis Pemisah Tiket ===== */
+.pdf-dashed-divider {
+    border: none;
+    border-top: 1px dashed #cbd5e1;
+    margin: 16px 0;
+}
+
+/* ===== Tabel Rincian Biaya ===== */
+.pdf-bill-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #e2e8f0;
+}
+
+.pdf-bill-table thead th {
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-size: 9px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    padding: 8px 10px;
+    text-align: left;
+}
+
+.pdf-bill-table tbody td {
+    padding: 10px;
+    font-size: 10.5px;
+    color: #1e293b;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: top;
+}
+
+.pdf-bill-sub {
+    font-size: 9px;
+    color: #64748b;
+    margin-top: 2px;
+}
+
+.pdf-bill-col-desc {
+    width: 48%;
+}
+
+.pdf-bill-col-rate {
+    width: 20%;
+    text-align: right;
+}
+
+.pdf-bill-col-qty {
+    width: 12%;
+    text-align: center;
+}
+
+.pdf-bill-col-total {
+    width: 20%;
+    text-align: right;
+}
+
+.pdf-bill-table thead .pdf-text-right,
+.pdf-bill-table tbody .pdf-text-right,
+.pdf-bill-table tfoot .pdf-text-right {
+    text-align: right;
+}
+
+.pdf-bill-table thead .pdf-text-center,
+.pdf-bill-table tbody .pdf-text-center {
+    text-align: center;
+}
+
+.pdf-total-row td {
+    background-color: #f8fafc;
+    border-top: 2px solid #4f46e5;
+    padding: 11px 10px;
+    vertical-align: middle;
+}
+
+.pdf-total-label {
+    font-size: 10.5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: #334155;
+    text-align: right;
+}
+
+.pdf-total-amount {
+    font-size: 14px;
+    font-weight: bold;
+    color: #0f172a;
+    text-align: right;
+}
+
+/* ===== Catatan Pelanggan ===== */
+.pdf-note-box {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 3px solid #4f46e5;
+    padding: 10px 12px;
+    margin-top: 16px;
+}
+
+.pdf-note-title {
+    font-size: 9px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #0f172a;
+    margin: 0 0 4px 0;
+}
+
+.pdf-note-list {
+    margin: 0;
+    padding-left: 14px;
+    font-size: 9.5px;
+    color: #475569;
+    line-height: 1.5;
+}
+
+.pdf-note-list li {
+    margin-bottom: 2px;
+}
+
+/* ===== Footer Dokumen ===== */
+.pdf-footer {
+    border-top: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+    padding: 10px 22px;
+    border-radius: 0 0 7px 7px;
+}
+
+.pdf-footer-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.pdf-footer-left {
+    width: 55%;
+    font-size: 8.5px;
+    color: #64748b;
+    vertical-align: middle;
+}
+
+.pdf-footer-right {
+    width: 45%;
+    font-size: 8.5px;
+    color: #475569;
+    font-weight: bold;
+    text-align: right;
+    vertical-align: middle;
+}
